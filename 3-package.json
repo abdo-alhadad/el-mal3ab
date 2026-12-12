@@ -1,0 +1,13 @@
+{
+  "name": "el-mal3ab",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Football league table demo: Cloudflare Worker API + D1, vanilla JS page",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^3.80.0"
+  }
+}

@@ -1,0 +1,8 @@
+name = "el-mal3ab"
+main = "worker.js"
+compatibility_date = "2024-11-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "el-mal3ab"
+database_id = "PLACEHOLDER"
