@@ -9,6 +9,7 @@ collected or stored — no players, no phone numbers, no emails.
 
 - Live demo: https://el-mal3ab.maracana-coffee.workers.dev/
 - Repo: https://github.com/abdo-alhadad/el-mal3ab
+- Demo video: [demo.mp4](demo.mp4)
 
 ![El Mal3ab standings](screenshot.png)
 
