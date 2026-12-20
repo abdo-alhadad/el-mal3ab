@@ -185,6 +185,7 @@ const PAGE = `<!doctype html>
   .results li{display:flex;align-items:center;gap:10px;padding:11px 14px;border-bottom:1px solid #1D1D22}
   .results li:last-child{border-bottom:0}
   .score{font-family:"IBM Plex Mono",monospace;font-size:15px;font-weight:600;color:var(--acid);
+    direction:ltr;unicode-bidi:isolate;
     background:#1A1A20;border:1px solid var(--line);border-radius:3px;padding:4px 9px;white-space:nowrap}
   .teams{flex:1;min-width:0;font-size:13px;line-height:1.7}
   .teams span{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
