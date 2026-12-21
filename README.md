@@ -1,3 +1,5 @@
+**Live:** https://el-mal3ab.maracana-coffee.workers.dev/
+
 # الملعب · El Mal3ab — league table demo
 
 A small football league board. You record a result, and the standings table is computed in SQL on
